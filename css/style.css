@@ -1,0 +1,14 @@
+body {
+    text-align: center; 
+    margin: 40px;
+    background: #d1fffe;
+} 
+
+video {
+    width: 100%; max-width: 800px; 
+} 
+
+p {
+    font-size: 40px;
+    text-shadow: 4px 4px 4px gray;
+}
